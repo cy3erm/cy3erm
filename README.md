@@ -14,7 +14,7 @@ HackerOne impact score in the 97th percentile.
 | Mautic | SQL injection (co-credited) | CVE-2026-11519 |
 | Frigate | BOLA, SSRF, denial of service | 3 advisories |
 | Kestra | Stored XSS | GHSA-8468-cj9j-hg26 |
-| NocoDB | Stored XSS | GHSA-638g-xw92-xq9x |
+| NocoDB | Stored XSS in the table deletion dialog | CVE-2026-126274 |
 | changedetection.io | Stored XSS in the restock price graph | GHSA-6mwm-q792-cp99 |
 
 ## Responsible disclosure
