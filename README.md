@@ -15,6 +15,7 @@ HackerOne impact score in the 97th percentile.
 | Frigate | BOLA, SSRF, denial of service | 3 advisories |
 | Kestra | Stored XSS | GHSA-8468-cj9j-hg26 |
 | NocoDB | Stored XSS | GHSA-638g-xw92-xq9x |
+| changedetection.io | Stored XSS in the restock price graph | GHSA-6mwm-q792-cp99 |
 
 ## Responsible disclosure
 
